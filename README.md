@@ -23,4 +23,4 @@ Programador e arquiteto de software, com mais de 10 anos em tecnologia. Trabalho
 
 ## Contato
 
-[techwolf.com.br](https://techwolf.com.br) · [Fale comigo](https://techwolf.com.br/contato.html)
+[LinkedIn](https://www.linkedin.com/in/kaic-cardoso-ti) · [techwolf.com.br](https://techwolf.com.br) · [Fale comigo](https://techwolf.com.br/contato.html)
